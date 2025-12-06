@@ -1,0 +1,30 @@
+spring:
+  application:
+    name: timetable-generator
+  
+  datasource:
+    url: jdbc:mysql://localhost:3306/timetable_db
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.MySQL8Dialect
+        format_sql: true
+  
+  server:
+    servlet:
+      context-path: /
+    port: 8080
+
+logging:
+  level:
+    root: INFO
+    com.example.timetable: DEBUG
+    org.springframework.web: DEBUG
+    org.hibernate.SQL: DEBUG
